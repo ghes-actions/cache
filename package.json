@@ -45,7 +45,7 @@
     "jest-circus": "^29.7.0",
     "nock": "^13.2.9",
     "prettier": "^3.6.2",
-    "ts-jest": "^29.4.0",
+    "ts-jest": "^29.4.15",
     "typescript": "^5.8.3"
   },
   "engines": {
